@@ -1,5 +1,5 @@
 'use strict';
-var APP_VERSION = 'v1';
+var APP_VERSION = 'v2';
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   function syncTheme() {

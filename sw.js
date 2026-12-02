@@ -1,6 +1,6 @@
-// Master Plan masterplan-v1
-const C = 'masterplan-v1';
-const F = ['./', 'index.html', 'style.css?v=1', 'mp.css?v=1', 'mp-data.js?v=1', 'mp-ui.js?v=1', 'app.js?v=1', 'manifest.json',
+// Master Plan masterplan-v2
+const C = 'masterplan-v2';
+const F = ['./', 'index.html', 'style.css?v=2', 'mp.css?v=2', 'mp-data.js?v=2', 'mp-ui.js?v=2', 'app.js?v=2', 'manifest.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.png', 'icons/icon.ico'];
 self.addEventListener('install', (e) => {
   self.skipWaiting();
