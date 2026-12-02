@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Master Plan</title>
+<meta name="description" content="Phillip and wife's Master Plan: buy a house in Jamaica with NHT, save $50 a week in JMMB, and pay off all debts.">
+<meta name="theme-color" content="#0b6b34">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Master Plan">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="mp.css?v=1">
+<script>try{var t=localStorage.getItem('mp-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+</head>
+<body>
+<div id="upd" class="upd" hidden><button type="button" id="updBtn">Update available — tap to refresh</button></div>
+<header class="top">
+  <div class="brand"><img src="icons/icon-192.png" alt="" width="40" height="40"><div><b>Master Plan</b><small>Jamaica house · JMMB · Debt free</small></div></div>
+  <button type="button" id="themeBtn" class="pill-btn" aria-pressed="false">Dark mode</button>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+<main>
+  <h1>Our Master Plan</h1>
+  <p class="lead">Phillip &amp; wife: buy a house in Jamaica through NHT, save in JMMB every week, and pay off every debt.</p>
+  <div id="mp-root"><p class="lead">Loading…</p></div>
+  <p class="fine center">Master Plan · <span id="ver">App version v1</span></p>
+</main>
+<script src="mp-data.js?v=1"></script>
+<script src="mp-ui.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
